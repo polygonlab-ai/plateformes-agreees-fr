@@ -6,6 +6,26 @@ changement de la liste officielle donne une version de correctif, publiée autom
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet respecte
 le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [0.2.3] - 2026-12-08 - Liste du 08/12/2026 : 1 entrée, 1 sortie, 2 autres modifications
+
+### Entrées dans une liste
+
+- @iPaidThat - PA des Banques Populaires et Caisses d'Épargne (Saint-Grégoire) (immatriculée)
+
+### Sorties
+
+- iPaidThat (Saint-Grégoire)
+
+### Autres modifications
+
+- QONTO (Paris) : adresse_voie 18 Rue de Navarin -> 6 impasse Bonne Nouvelle
+- QONTO (Paris) : adresse_code_postal 75009 -> 75010
+
+### Listes
+
+- Plateformes qui remplissent toutes les conditions, tests d'interopérabilité compris : 159 plateformes
+- Plateformes au dossier complet, en attente des tests d'interopérabilité : 5 plateformes
+
 ## [0.2.2] - 2026-11-21 - Intégration continue au vert
 
 ### Corrigé
@@ -109,6 +129,7 @@ le [versionnage sémantique](https://semver.org/lang/fr/).
 - Les adresses de contact des fichiers officiels ne sont jamais recopiées ; aucun SIREN n'est déduit du nom (les fichiers n'en donnent pas).
 - Source : DGFiP, impots.gouv.fr, Licence Ouverte 2.0.
 
+[0.2.3]: https://github.com/polygonlab-ai/plateformes-agreees-fr/releases/tag/v0.2.3
 [0.2.2]: https://github.com/polygonlab-ai/plateformes-agreees-fr/releases/tag/v0.2.2
 [0.2.1]: https://github.com/polygonlab-ai/plateformes-agreees-fr/releases/tag/v0.2.1
 [0.2.0]: https://github.com/polygonlab-ai/plateformes-agreees-fr/releases/tag/v0.2.0

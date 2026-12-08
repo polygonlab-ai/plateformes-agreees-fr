@@ -1,15 +1,15 @@
 {
     "source": "DGFiP, impots.gouv.fr",
     "page": "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees",
-    "lu_le": "2026-11-21T23:40:41+01:00",
-    "date_source": "2026-11-21",
+    "lu_le": "2026-12-08T06:20:04+01:00",
+    "date_source": "2026-12-08",
     "fichiers": [
         {
             "cle": "immatriculee",
             "fichier": "liste_pa_attente_rapport_audit.xlsx",
             "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/listes_plateformes_agreees/liste_pa_attente_rapport_audit.xlsx",
-            "sha256": "2d81b61301f117295b125a3c81cf9b626526108ed796d14bff40a35e2a6c5356",
-            "taille": 29366,
+            "sha256": "674f8c99a17757fa209e19d8b58652e3c13f398d399c37ba70c3a697a5fd05d3",
+            "taille": 29390,
             "derniere_modification": null,
             "date_indiquee": null,
             "feuille": "Feuille1",
@@ -26,13 +26,13 @@
         },
         {
             "cle": "attente_tests_interoperabilite",
-            "fichier": "liste_pa_attente_test_interop.ods",
-            "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/listes_plateformes_agreees/liste_pa_attente_test_interop.ods",
-            "sha256": "0df7fb47a64d9db34e08f8c72e17462c2f940749a8b5c9f8bd1448036b623062",
-            "taille": 20435,
+            "fichier": "liste_pa_attente_test_interop.xlsx",
+            "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/listes_plateformes_agreees/liste_pa_attente_test_interop.xlsx",
+            "sha256": "f2c6094dcc4ec18440036c17368b98d5cbf1515c81f48db9babf5faf01d2143e",
+            "taille": 7578,
             "derniere_modification": null,
             "date_indiquee": null,
-            "feuille": "PA en attente tests inter-operabilite",
+            "feuille": "PA en attente tests inter-opera",
             "colonnes": [
                 "Nom commercial",
                 "Adresse de l'établissement principal > Voie",

@@ -1,7 +1,7 @@
 {
     "source": "DGFiP, impots.gouv.fr",
     "page": "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees",
-    "date_source": "2026-11-21",
+    "date_source": "2026-12-08",
     "nombre": 164,
     "nombres": {
         "immatriculee": 159,
@@ -1199,8 +1199,8 @@
             "immatriculation_en_attente": false
         },
         {
-            "cle": "nom:ipaidthat",
-            "nom_commercial": "iPaidThat",
+            "cle": "nom:ipaidthat-pa-des-banques-populaires-et-caisses-d-epargne",
+            "nom_commercial": "@iPaidThat - PA des Banques Populaires et Caisses d'Épargne",
             "statut": "immatriculee",
             "adresse": {
                 "voie": "Avenue d'Alphasis",
@@ -1665,8 +1665,8 @@
             "nom_commercial": "QONTO",
             "statut": "immatriculee",
             "adresse": {
-                "voie": "18 Rue de Navarin",
-                "code_postal": "75009",
+                "voie": "6 impasse Bonne Nouvelle",
+                "code_postal": "75010",
                 "commune_ou_pays": "Paris",
                 "pays": "France"
             },
